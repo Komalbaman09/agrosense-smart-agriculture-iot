@@ -150,6 +150,29 @@ AWS Lambda execution and processing logs are available in Amazon CloudWatch.
 
 The dashboard displays sensor readings and connectivity/latency metrics based on the project's monitoring dataset. Connectivity and latency values are simulated rather than live AWS IoT device-status measurements.
 
+## Project Screenshots
+
+### Flask Dashboard
+![AgroSense Dashboard](screenshots/dashboard.png)
+
+### AWS IoT Core Device
+![AWS IoT Thing](screenshots/iot-core-thing.png)
+
+### AWS IoT Rule
+![AWS IoT Rule](screenshots/iot-rule.png)
+
+### AWS Lambda
+![Lambda Function](screenshots/lambda-function.png)
+
+### Amazon DynamoDB
+![DynamoDB Sensor Data](screenshots/dynamodb-data.png)
+
+### Amazon CloudWatch
+![CloudWatch Logs](screenshots/cloudwatch-logs.png)
+
+### Terraform Infrastructure
+![Terraform Output](screenshots/terraform-output.png)
+
 ## Documentation
 
 - Architecture: `docs/architecture.md`
