@@ -1,0 +1,702 @@
+[
+    {
+        "timestamp": "2026-12-07T05:02:24.191998+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 106.03,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192379+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 80.72,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192386+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 344.73,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192391+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 286.09,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192395+00:00",
+        "device_id": "AS-105",
+        "connected": false,
+        "latency_ms": 353.63,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192400+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 56.4,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192403+00:00",
+        "device_id": "AS-102",
+        "connected": false,
+        "latency_ms": 124.77,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192408+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 120.96,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192412+00:00",
+        "device_id": "AS-104",
+        "connected": false,
+        "latency_ms": 212.14,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192415+00:00",
+        "device_id": "AS-105",
+        "connected": false,
+        "latency_ms": 450.39,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192419+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 198.45,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192425+00:00",
+        "device_id": "AS-102",
+        "connected": false,
+        "latency_ms": 412.06,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192429+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 180.2,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192433+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 229.83,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192437+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 307.47,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192441+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 212.63,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192445+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 428.22,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192449+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 124.23,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192452+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 363.34,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192456+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 423.34,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192460+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 71.32,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192464+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 258.29,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192468+00:00",
+        "device_id": "AS-103",
+        "connected": false,
+        "latency_ms": 151.34,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192471+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 92.03,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192475+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 71.37,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192481+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 496.64,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192485+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 368.39,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192488+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 463.33,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192492+00:00",
+        "device_id": "AS-104",
+        "connected": false,
+        "latency_ms": 421.99,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192496+00:00",
+        "device_id": "AS-105",
+        "connected": false,
+        "latency_ms": 299.32,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192501+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 128.47,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192505+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 313.97,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192509+00:00",
+        "device_id": "AS-103",
+        "connected": false,
+        "latency_ms": 345.43,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192513+00:00",
+        "device_id": "AS-104",
+        "connected": false,
+        "latency_ms": 261.53,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192516+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 105.15,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192520+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 373.97,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192524+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 345.66,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192527+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 230.71,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192531+00:00",
+        "device_id": "AS-104",
+        "connected": false,
+        "latency_ms": 337.42,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192535+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 52.36,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192538+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 53.65,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192542+00:00",
+        "device_id": "AS-102",
+        "connected": false,
+        "latency_ms": 356.96,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192546+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 228.25,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192550+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 222.2,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192553+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 321.44,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192557+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 224.56,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192561+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 371.6,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192564+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 459.33,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192568+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 110.48,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192572+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 335.15,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192575+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 144.98,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192579+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 236.45,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192583+00:00",
+        "device_id": "AS-103",
+        "connected": false,
+        "latency_ms": 406.5,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192587+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 381.51,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192590+00:00",
+        "device_id": "AS-105",
+        "connected": false,
+        "latency_ms": 151.25,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192594+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 104.99,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192599+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 414.18,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192602+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 444.93,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192606+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 206.6,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192609+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 153.24,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192613+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 334.86,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192617+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 438.01,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192621+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 377.13,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192624+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 65.87,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192628+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 59.84,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192632+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 454.3,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192636+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 416.06,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192640+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 323.24,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192644+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 370.18,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192647+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 447.76,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192651+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 257.52,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192655+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 66.89,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192658+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 192.05,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192662+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 233.92,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192666+00:00",
+        "device_id": "AS-105",
+        "connected": false,
+        "latency_ms": 192.36,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192670+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 179.85,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192673+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 84.26,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192678+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 495.67,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192681+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 92.75,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192685+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 327.99,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192689+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 171.17,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192694+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 347.74,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192698+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 439.19,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192701+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 437.0,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192705+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 129.99,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192709+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 187.4,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192712+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 162.98,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192716+00:00",
+        "device_id": "AS-103",
+        "connected": false,
+        "latency_ms": 416.57,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192720+00:00",
+        "device_id": "AS-104",
+        "connected": false,
+        "latency_ms": 56.34,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192725+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 263.03,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192729+00:00",
+        "device_id": "AS-101",
+        "connected": false,
+        "latency_ms": 428.51,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192733+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 289.32,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192736+00:00",
+        "device_id": "AS-103",
+        "connected": true,
+        "latency_ms": 222.71,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192741+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 193.49,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192744+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 197.91,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192748+00:00",
+        "device_id": "AS-101",
+        "connected": true,
+        "latency_ms": 146.09,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192751+00:00",
+        "device_id": "AS-102",
+        "connected": true,
+        "latency_ms": 473.62,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192755+00:00",
+        "device_id": "AS-103",
+        "connected": false,
+        "latency_ms": 332.79,
+        "status": "FAILED"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192759+00:00",
+        "device_id": "AS-104",
+        "connected": true,
+        "latency_ms": 448.67,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-12-07T05:02:24.192762+00:00",
+        "device_id": "AS-105",
+        "connected": true,
+        "latency_ms": 92.01,
+        "status": "SUCCESS"
+    }
+]

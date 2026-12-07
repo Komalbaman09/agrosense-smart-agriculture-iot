@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfplan
+terraform/terraform.tfvars
+
+# AWS private certificates and keys
+config/certs/private.pem.key
+config/certs/device.pem.crt
+config/certs/
+
+# Lambda deployment package
+lambda_function.zip
+
+# Mac
+.DS_Store

@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AgroSense Smart Agriculture Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #edf3ee;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            background: #176b3a;
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            flex: 1;
+            min-width: 180px;
+            text-align: center;
+            box-shadow: 0 3px 8px #ccc;
+        }
+        .card h3 {
+            color: #176b3a;
+        }
+        .value {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .chart-container {
+            background: white;
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 12px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        th {
+            background: #23864c;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>AgroSense Smart Agriculture IoT Dashboard</h1>
+    <p>AWS Cloud-Based Farm Sensor Monitoring</p>
+</header>
+
+<div class="cards">
+    <div class="card">
+        <h3>Total Sensor Records</h3>
+        <div class="value">{{ total_records }}</div>
+    </div>
+    <div class="card">
+        <h3>Average Temperature</h3>
+        <div class="value">{{ avg_temperature }} °C</div>
+    </div>
+    <div class="card">
+        <h3>Average Soil Moisture</h3>
+        <div class="value">{{ avg_moisture }} %</div>
+    </div>
+    <div class="card">
+        <h3>Average Humidity</h3>
+        <div class="value">{{ avg_humidity }} %</div>
+    </div>
+    <div class="card">
+        <h3>Connected Sensors</h3>
+        <div class="value">{{ connected }}</div>
+    </div>
+    <div class="card">
+        <h3>Disconnected Sensors</h3>
+        <div class="value">{{ disconnected }}</div>
+    </div>
+    <div class="card">
+        <h3>Average Network Latency</h3>
+        <div class="value">{{ avg_latency }} ms</div>
+    </div>
+</div>
+
+<div class="chart-container">
+    <h2>Sensor Temperature Monitoring</h2>
+    <canvas id="temperatureChart"></canvas>
+</div>
+
+<div class="chart-container">
+    <h2>Soil Moisture Monitoring</h2>
+    <canvas id="moistureChart"></canvas>
+</div>
+
+<h2>Sensor Data Records</h2>
+
+<table>
+    <tr>
+        <th>Farm ID</th>
+        <th>Device ID</th>
+        <th>Temperature (°C)</th>
+        <th>Soil Moisture (%)</th>
+        <th>Humidity (%)</th>
+        <th>Timestamp</th>
+    </tr>
+    {% for item in data %}
+    <tr>
+        <td>{{ item.farm_id }}</td>
+        <td>{{ item.device_id }}</td>
+        <td>{{ item.temperature }}</td>
+        <td>{{ item.soil_moisture }}</td>
+        <td>{{ item.humidity }}</td>
+        <td>{{ item.timestamp }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<script>
+const timestamps = {{ data | map(attribute='timestamp') | list | tojson }};
+const temperatures = {{ data | map(attribute='temperature') | list | tojson }};
+const moisture = {{ data | map(attribute='soil_moisture') | list | tojson }};
+
+new Chart(document.getElementById('temperatureChart'), {
+    type: 'line',
+    data: {
+        labels: timestamps,
+        datasets: [{
+            label: 'Temperature (°C)',
+            data: temperatures,
+            borderColor: 'red',
+            fill: false,
+            tension: 0.3
+        }]
+    },
+    options: { responsive: true, scales: { x: { display: false } } }
+});
+
+new Chart(document.getElementById('moistureChart'), {
+    type: 'line',
+    data: {
+        labels: timestamps,
+        datasets: [{
+            label: 'Soil Moisture (%)',
+            data: moisture,
+            borderColor: 'green',
+            fill: false,
+            tension: 0.3
+        }]
+    },
+    options: { responsive: true, scales: { x: { display: false } } }
+});
+</script>
+
+</body>
+</html>
+
